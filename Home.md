@@ -1,3 +1,1 @@
-Welcome to the docs wiki!
-
-* [AMD SEV] analysis
+* [AMD SEV](AMD-SEV-integration) analysis
